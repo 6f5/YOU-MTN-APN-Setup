@@ -1,0 +1,137 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE plist PUBLIC "-//Apple//DTD PLIST 1.0//EN" "http://www.apple.com/DTDs/PropertyList-1.0.dtd">
+<plist version="1.0">
+<dict>
+	<key>PayloadContent</key>
+	<array>
+		<dict>
+			<key>APNs</key>
+			<array>
+				<!-- Cellular Data APN -->
+				<dict>
+					<key>Name</key>
+					<string>fast-internet</string>
+					<key>AuthenticationMethod</key>
+					<string>PAP</string>
+					<key>Username</key>
+					<string>net</string>
+					<key>Password</key>
+					<string>net</string>
+					<key>IsDefault</key>
+					<true/>
+					<key>DefaultProtocolMask</key>
+					<integer>1</integer>
+					<key>AllowedProtocolMask</key>
+					<integer>1</integer>
+					<key>AllowedProtocolMaskInRoaming</key>
+					<integer>1</integer>
+				</dict>
+			</array>
+			<key>PayloadDescription</key>
+			<string>Cellular Data APN for YOU Yemen</string>
+			<key>PayloadDisplayName</key>
+			<string>YOU Yemen Cellular Data</string>
+			<key>PayloadIdentifier</key>
+			<string>com.you.yemen.apn.cellular</string>
+			<key>PayloadOrganization</key>
+			<string>YOU Yemen</string>
+			<key>PayloadType</key>
+			<string>com.apple.apn.managed</string>
+			<key>PayloadUUID</key>
+			<string>A1B2C3D4-E5F6-7890-ABCD-EF1234567890</string>
+			<key>PayloadVersion</key>
+			<integer>1</integer>
+		</dict>
+
+		<!-- MMS APN -->
+		<dict>
+			<key>PayloadDescription</key>
+			<string>MMS APN for YOU Yemen</string>
+			<key>PayloadDisplayName</key>
+			<string>YOU Yemen MMS</string>
+			<key>PayloadIdentifier</key>
+			<string>com.you.yemen.apn.mms</string>
+			<key>PayloadOrganization</key>
+			<string>YOU Yemen</string>
+			<key>PayloadType</key>
+			<string>com.apple.mms.managed</string>
+			<key>PayloadUUID</key>
+			<string>C3D4E5F6-A7B8-9012-CDEF-123456789012</string>
+			<key>PayloadVersion</key>
+			<integer>1</integer>
+			<key>MMSC</key>
+			<string>http://192.168.97.1/mmsc</string>
+			<key>MMSProxy</key>
+			<string>192.168.97.1</string>
+			<key>MMSProxyPort</key>
+			<integer>3130</integer>
+			<key>MaxMessageSize</key>
+			<integer>1048576</integer>
+			<key>APNName</key>
+			<string>fast-mms</string>
+			<key>Username</key>
+			<string>mms</string>
+			<key>Password</key>
+			<string>mms</string>
+			<key>AuthenticationMethod</key>
+			<string>PAP</string>
+		</dict>
+
+		<!-- Personal Hotspot APN -->
+		<dict>
+			<key>APNs</key>
+			<array>
+				<dict>
+					<key>Name</key>
+					<string>fast-internet</string>
+					<key>AuthenticationMethod</key>
+					<string>PAP</string>
+					<key>Username</key>
+					<string>net</string>
+					<key>Password</key>
+					<string>net</string>
+					<key>IsDefault</key>
+					<true/>
+					<key>DefaultProtocolMask</key>
+					<integer>1</integer>
+					<key>AllowedProtocolMask</key>
+					<integer>1</integer>
+					<key>AllowedProtocolMaskInRoaming</key>
+					<integer>1</integer>
+				</dict>
+			</array>
+			<key>PayloadDescription</key>
+			<string>Personal Hotspot APN for YOU Yemen</string>
+			<key>PayloadDisplayName</key>
+			<string>YOU Yemen Hotspot</string>
+			<key>PayloadIdentifier</key>
+			<string>com.you.yemen.apn.hotspot</string>
+			<key>PayloadOrganization</key>
+			<string>YOU Yemen</string>
+			<key>PayloadType</key>
+			<string>com.apple.apn.managed.personal-hotspot</string>
+			<key>PayloadUUID</key>
+			<string>D4E5F6A7-B8C9-0123-DEFA-234567890123</string>
+			<key>PayloadVersion</key>
+			<integer>1</integer>
+		</dict>
+	</array>
+
+	<key>PayloadDescription</key>
+	<string>Full APN configuration for YOU (formerly MTN) Yemen — includes Cellular Data, MMS, and Personal Hotspot</string>
+	<key>PayloadDisplayName</key>
+	<string>YOU Yemen — Full APN Settings</string>
+	<key>PayloadIdentifier</key>
+	<string>com.you.yemen.apn.full</string>
+	<key>PayloadOrganization</key>
+	<string>YOU Yemen</string>
+	<key>PayloadRemovalDisallowed</key>
+	<false/>
+	<key>PayloadType</key>
+	<string>Configuration</string>
+	<key>PayloadUUID</key>
+	<string>E5F6A7B8-C9D0-1234-EFAB-345678901234</string>
+	<key>PayloadVersion</key>
+	<integer>1</integer>
+</dict>
+</plist>
